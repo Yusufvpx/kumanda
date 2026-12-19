@@ -1,4 +1,4 @@
 {
- "imza": "wO2StIyvBJzfS+FTcpds7SokhFp9uwTRHJJ7Q+NCMokt/6cgWqdsWYfXrrE1QOKBuLTWMKPLRhpu1HtLyeWKCQ==",
- "veri": "{\"boy\":15392256,\"dosya\":\"Kumanda-1.3.1.exe\",\"notlar\":[\"Ağ kartı ayarındaki “İşlem tamamlanamadı (4)” hatası düzeltildi\",\"Alexa ile ev dışından açma adımları eklendi\"],\"sha256\":\"771290269cd8eca12f7b4226dfd45327c28672870ef43b215c172467ea2ed878\",\"surum\":\"1.3.1\"}"
+ "imza": "5wz43OyGCojQtRO1UqfJp+wEu/rp4JIJhnzxuHWQYQffOaLs2v6RSOTbx0LWzVKxLTcZzbN2YzIq6vVCHfBcAA==",
+ "veri": "{\"boy\":15464448,\"dosya\":\"Kumanda-1.4.0.exe\",\"notlar\":[\"Canlı ekran ve touchpad mobil veride çok daha akıcı. Ayarlara mikrofon testi eklendi.\"],\"sha256\":\"04759dc144b939616d2c08b7cf1b4f8207f6ac0c3a0e06f7da104800b2b2e57a\",\"surum\":\"1.4.0\"}"
 }
