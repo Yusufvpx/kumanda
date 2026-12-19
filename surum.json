@@ -1,4 +1,4 @@
 {
- "imza": "5wz43OyGCojQtRO1UqfJp+wEu/rp4JIJhnzxuHWQYQffOaLs2v6RSOTbx0LWzVKxLTcZzbN2YzIq6vVCHfBcAA==",
- "veri": "{\"boy\":15464448,\"dosya\":\"Kumanda-1.4.0.exe\",\"notlar\":[\"Canlı ekran ve touchpad mobil veride çok daha akıcı. Ayarlara mikrofon testi eklendi.\"],\"sha256\":\"04759dc144b939616d2c08b7cf1b4f8207f6ac0c3a0e06f7da104800b2b2e57a\",\"surum\":\"1.4.0\"}"
+ "imza": "pwsr7fleU4Rc1zfqRim7/Q/CofnNCCAwmw95oBHHYiG4k8m3eCXrs7QvTyRi5tqB6Y0/T3uD+LYjrzYjXtyKBQ==",
+ "veri": "{\"boy\":15532544,\"dosya\":\"Kumanda-1.4.1.exe\",\"notlar\":[\"Görev Yöneticisi gibi pencereler açılınca fare ve tuşların takılı kalması düzeltildi. Kilit açma daha sağlam: Ayarlardan bir kez Güncelle deyin.\"],\"sha256\":\"5f353ccbb9b9d91dac66b8225fa13016f11b2a0f16dcfcb3cc33623a3b188745\",\"surum\":\"1.4.1\"}"
 }
