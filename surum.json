@@ -1,4 +1,4 @@
 {
- "imza": "FLtWvLDsDm+yF1dEgT+eSjWQzVjGSiN3LyHDJRoXHS2rNB9WJw7GQ0Ocr9nvc73IGh8SLHWxny7OM+/NH+XhBg==",
- "veri": "{\"boy\":15382016,\"dosya\":\"Kumanda-1.3.0.exe\",\"notlar\":[\"Uygulamayı açmak bilgisayarı uyandırmaz; uykuda, hazırda veya kapalı olduğu yazar\",\"Kilidi telefondan parmak iziyle açma\",\"Tailscale ile ev dışından bağlanma\",\"Bilgisayar başka bir ağdayken açma sinyali için ek yollar\"],\"sha256\":\"f7c4f4864ce40241381c374ee0a6e614050383328aecb478805cf03f26bf7875\",\"surum\":\"1.3.0\"}"
+ "imza": "wO2StIyvBJzfS+FTcpds7SokhFp9uwTRHJJ7Q+NCMokt/6cgWqdsWYfXrrE1QOKBuLTWMKPLRhpu1HtLyeWKCQ==",
+ "veri": "{\"boy\":15392256,\"dosya\":\"Kumanda-1.3.1.exe\",\"notlar\":[\"Ağ kartı ayarındaki “İşlem tamamlanamadı (4)” hatası düzeltildi\",\"Alexa ile ev dışından açma adımları eklendi\"],\"sha256\":\"771290269cd8eca12f7b4226dfd45327c28672870ef43b215c172467ea2ed878\",\"surum\":\"1.3.1\"}"
 }
