@@ -1,4 +1,4 @@
 {
- "imza": "TxDDeNUFb6/kE+g+D37XUqiFqFeGl64tl92Rvyux1wHd9lpVrYu062SWtYQ+eO6+fZWviq32pWrJDrGW+JcNAw==",
- "veri": "{\"boy\":12632064,\"dosya\":\"Kumanda-1.2.0.exe\",\"notlar\":[\"Uygulama içinden güncelleme\"],\"sha256\":\"f6c7e045da3ad1d1e049e960315f20da9135fec59aac6064e78cdfec90741b3f\",\"surum\":\"1.2.0\"}"
+ "imza": "FLtWvLDsDm+yF1dEgT+eSjWQzVjGSiN3LyHDJRoXHS2rNB9WJw7GQ0Ocr9nvc73IGh8SLHWxny7OM+/NH+XhBg==",
+ "veri": "{\"boy\":15382016,\"dosya\":\"Kumanda-1.3.0.exe\",\"notlar\":[\"Uygulamayı açmak bilgisayarı uyandırmaz; uykuda, hazırda veya kapalı olduğu yazar\",\"Kilidi telefondan parmak iziyle açma\",\"Tailscale ile ev dışından bağlanma\",\"Bilgisayar başka bir ağdayken açma sinyali için ek yollar\"],\"sha256\":\"f7c4f4864ce40241381c374ee0a6e614050383328aecb478805cf03f26bf7875\",\"surum\":\"1.3.0\"}"
 }
